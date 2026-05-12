@@ -1,0 +1,265 @@
+�:root {
+  --paper: #d5be86;
+  --paper-light: #e8d7a8;
+  --paper-dark: #b08a4f;
+  --ink: #1e1a13;
+  --panel: #e6d8abcc;
+  --line: #986f3f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: #2f1f11;
+}
+
+.page {
+  width: min(900px, 96vw);
+  min-height: 100vh;
+  margin: 8px auto;
+  padding: 18px 20px 24px;
+  background: url("assets/background/paper.jpg") center / 100% 100% no-repeat;
+  border: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.crest {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+}
+
+.crest-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: sepia(1) saturate(2.2) hue-rotate(340deg) brightness(0.86) contrast(0.95);
+  opacity: 0.92;
+  mix-blend-mode: multiply;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: clamp(16px, 1.7vw, 30px);
+  line-height: 1.1;
+  font-weight: 500;
+}
+
+.sub-brand {
+  margin: 0;
+  font-size: clamp(14px, 1.4vw, 24px);
+}
+
+.lead {
+  text-align: center;
+  max-width: 950px;
+  margin: 90px auto 52px;
+  font-size: clamp(20px, 2.1vw, 46px);
+  line-height: 1.18;
+}
+
+.cta {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  background: #e2d29f;
+  border: 1px solid #9c7a45;
+  padding: 12px 28px;
+  font-size: clamp(18px, 2vw, 42px);
+  line-height: 1;
+}
+
+.center { text-align: center; }
+
+.info-grid {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  text-align: center;
+}
+
+.info-card h3 {
+  margin: 0 0 10px;
+  font-size: clamp(14px, 1.5vw, 26px);
+  font-weight: 400;
+}
+
+.info-box {
+  display: inline-block;
+  background: var(--panel);
+  padding: 16px 20px;
+  font-size: clamp(14px, 1.45vw, 24px);
+  line-height: 1.05;
+}
+
+.separator {
+  margin: 26px -20px;
+  height: 24px;
+  border-top: 2px solid var(--line);
+  border-bottom: 2px solid var(--line);
+  opacity: 0.55;
+}
+
+.estate {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.estate img {
+  width: 100%;
+  height: 255px;
+  object-fit: cover;
+  border: 1px solid #8d6940;
+  background: #d8c89b;
+}
+
+.estate h2 {
+  margin: 0;
+  font-weight: 500;
+  font-size: clamp(18px, 1.45vw, 26px);
+}
+
+.price {
+  margin: 8px 0 18px;
+  font-size: clamp(16px, 1.25vw, 22px);
+}
+
+.copy, .features {
+  font-size: clamp(14px, 1.12vw, 20px);
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.next-wrap {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.next-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+  background: #e1d2a2;
+  border: 1px solid #9d7a4c;
+  padding: 8px 18px;
+  font-size: clamp(16px, 1.25vw, 22px);
+  line-height: 1;
+}
+
+@media (max-width: 900px) {
+  .page { padding: 14px; }
+  .lead { margin-top: 60px; }
+  .estate { grid-template-columns: 1fr; }
+  .estate img { height: auto; }
+  .info-grid { grid-template-columns: 1fr; }
+  .separator { margin-left: -14px; margin-right: -14px; }
+}
+
+.home-page {
+  width: min(1140px, 98vw);
+  min-height: 790px;
+  padding: 22px 28px 30px;
+}
+
+.home-page .brand {
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.home-page .crest {
+  width: 86px;
+  height: 86px;
+}
+
+.home-page .brand h1 {
+  font-size: clamp(30px, 3.1vw, 46px);
+}
+
+.home-page .sub-brand {
+  font-size: clamp(26px, 2.7vw, 42px);
+}
+
+.home-lead {
+  max-width: 980px;
+  margin: 124px auto 66px;
+  font-size: clamp(32px, 4vw, 10px);
+  line-height: 1.15;
+}
+
+.home-cta-wrap {
+  margin: 0 0 14px;
+}
+
+.home-cta {
+  min-width: 190px;
+  padding: 12px 22px;
+  font-size: clamp(24px, 2.9vw, 44px);
+}
+
+.home-info-grid {
+  margin-top: 0;
+  padding: 0 70px;
+  align-items: start;
+}
+
+.home-page .info-card h3 {
+  font-size: clamp(22px, 2.3vw, 34px);
+}
+
+.home-page .info-box {
+  min-height: 150px;
+  padding: 14px 22px;
+  font-size: clamp(20px, 2.15vw, 32px);
+}
+
+@media (max-width: 900px) {
+  .home-page {
+    min-height: 100vh;
+    padding: 16px 16px 24px;
+  }
+
+  .home-page .crest {
+    width: 60px;
+    height: 60px;
+  }
+
+  .home-page .brand h1 {
+    font-size: 28px;
+  }
+
+  .home-page .sub-brand {
+    font-size: 22px;
+  }
+
+  .home-lead {
+    margin: 54px auto 38px;
+    font-size: clamp(22px, 7vw, 34px);
+  }
+
+  .home-info-grid {
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  .home-page .info-box {
+    min-height: auto;
+  }
+}
